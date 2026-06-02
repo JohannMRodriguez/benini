@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "wayv-trigger-extension",
+  "version": "1.0",
+  "description": "wayv-trigger extension",
+  "permissions": [
+    "tabs",
+    "webNavigation",
+    "scripting"
+  ],
+  "host_permissions": [
+    "*://*.youtube.com/*",
+    "http://localhost:8000/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
